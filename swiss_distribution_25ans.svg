@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#bcc7d8" flood-opacity="0.6"/>
+    </filter>
+    <style>
+      .title{font:700 56px 'DejaVu Sans',Arial,sans-serif;fill:#222d3d}
+      .sub{font:400 30px 'DejaVu Sans',Arial,sans-serif;fill:#475973}
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#f5f8fc"/>
+  <text x="75" y="120" class="title">25 ans de distribution dans toute la Suisse</text>
+  <text x="78" y="175" class="sub">Réseau national de relais et dispatch</text>
+
+  <path filter="url(#shadow)" d="M140 520 L180 470 L250 430 L320 410 L395 380 L460 360 L550 355 L620 335 L705 350 L780 330 L860 345 L930 380 L995 392 L1060 425 L1110 470 L1160 530 L1120 575 L1055 610 L990 650 L910 665 L840 700 L760 705 L700 680 L630 690 L565 670 L505 675 L440 650 L380 655 L330 630 L275 625 L230 600 L180 560 Z" fill="#e7edf5" stroke="#b4c0d2" stroke-width="5"/>
+
+  <g stroke-linecap="round">
+    <g stroke="#add2ff" stroke-width="8" opacity="0.9">
+      <line x1="395" y1="560" x2="250" y2="500"/><line x1="395" y1="560" x2="300" y2="455"/><line x1="395" y1="560" x2="500" y2="470"/><line x1="395" y1="560" x2="620" y2="430"/><line x1="395" y1="560" x2="730" y2="500"/><line x1="395" y1="560" x2="880" y2="470"/><line x1="395" y1="560" x2="1000" y2="520"/><line x1="395" y1="560" x2="960" y2="600"/><line x1="395" y1="560" x2="820" y2="620"/><line x1="395" y1="560" x2="690" y2="590"/><line x1="395" y1="560" x2="560" y2="540"/><line x1="395" y1="560" x2="470" y2="610"/><line x1="395" y1="560" x2="340" y2="600"/><line x1="395" y1="560" x2="760" y2="420"/><line x1="395" y1="560" x2="900" y2="540"/><line x1="395" y1="560" x2="1060" y2="560"/>
+    </g>
+    <g stroke="#58a4ff" stroke-width="3">
+      <line x1="395" y1="560" x2="250" y2="500"/><line x1="395" y1="560" x2="300" y2="455"/><line x1="395" y1="560" x2="500" y2="470"/><line x1="395" y1="560" x2="620" y2="430"/><line x1="395" y1="560" x2="730" y2="500"/><line x1="395" y1="560" x2="880" y2="470"/><line x1="395" y1="560" x2="1000" y2="520"/><line x1="395" y1="560" x2="960" y2="600"/><line x1="395" y1="560" x2="820" y2="620"/><line x1="395" y1="560" x2="690" y2="590"/><line x1="395" y1="560" x2="560" y2="540"/><line x1="395" y1="560" x2="470" y2="610"/><line x1="395" y1="560" x2="340" y2="600"/><line x1="395" y1="560" x2="760" y2="420"/><line x1="395" y1="560" x2="900" y2="540"/><line x1="395" y1="560" x2="1060" y2="560"/>
+    </g>
+  </g>
+
+  <g fill="#49b85f" stroke="#fff" stroke-width="4">
+    <circle cx="250" cy="500" r="10"/><circle cx="300" cy="455" r="10"/><circle cx="500" cy="470" r="10"/><circle cx="620" cy="430" r="10"/><circle cx="730" cy="500" r="10"/><circle cx="880" cy="470" r="10"/><circle cx="1000" cy="520" r="10"/><circle cx="960" cy="600" r="10"/><circle cx="820" cy="620" r="10"/><circle cx="690" cy="590" r="10"/><circle cx="560" cy="540" r="10"/><circle cx="470" cy="610" r="10"/><circle cx="340" cy="600" r="10"/><circle cx="760" cy="420" r="10"/><circle cx="900" cy="540" r="10"/><circle cx="1060" cy="560" r="10"/>
+  </g>
+
+  <circle cx="395" cy="560" r="42" fill="#fff"/>
+  <g transform="translate(350,515)">
+    <circle cx="45" cy="45" r="43" fill="#8dc63f"/>
+    <path d="M8 22 C20 6, 38 -2, 61 1 C75 3,84 9,88 22 C70 20,53 20,36 22 C27 23,18 24,8 22Z" fill="#8a8a8f"/>
+    <path d="M14 24 C35 28,60 28,81 23" stroke="#fff" stroke-width="4" fill="none" opacity="0.95"/>
+    <path d="M45 29 C34 35,31 54,31 68" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M25 58 C39 60,52 60,64 58" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
