@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+  <defs>
+    <style>
+      .title{font:700 54px Arial,sans-serif;fill:#1f2d3d}
+      .sub{font:400 28px Arial,sans-serif;fill:#40566f}
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#f4f7fb"/>
+  <text x="70" y="105" class="title">25 ans de distribution dans toute la Suisse</text>
+  <text x="72" y="155" class="sub">Réseau national de relais</text>
+  <path d="M186 563 L221 516 L278 487 L322 450 L387 432 L445 402 L501 394 L555 365 L622 361 L685 335 L751 344 L808 327 L874 342 L921 369 L968 373 L1025 403 L1080 447 L1135 486 L1172 532 L1146 580 L1088 620 L1043 657 L980 683 L914 688 L857 721 L790 724 L735 702 L671 710 L611 694 L551 698 L499 678 L435 681 L387 661 L332 657 L287 636 L238 627 L198 602 Z" fill="#ebf1f8" stroke="#aebdd0" stroke-width="5"/>
+  <g fill="#43b943" stroke="#fff" stroke-width="4">
+    <circle cx="292" cy="515" r="10"/><circle cx="362" cy="466" r="10"/><circle cx="570" cy="470" r="10"/>
+    <circle cx="698" cy="430" r="10"/><circle cx="841" cy="460" r="10"/><circle cx="973" cy="474" r="10"/>
+    <circle cx="1052" cy="530" r="10"/><circle cx="962" cy="612" r="10"/><circle cx="856" cy="644" r="10"/>
+    <circle cx="752" cy="622" r="10"/><circle cx="644" cy="585" r="10"/><circle cx="520" cy="636" r="10"/>
+  </g>
+  <g stroke="#6fd36f" stroke-width="4" stroke-linecap="round" opacity=".75">
+    <line x1="430" y1="575" x2="292" y2="515"/><line x1="430" y1="575" x2="362" y2="466"/><line x1="430" y1="575" x2="570" y2="470"/>
+    <line x1="430" y1="575" x2="698" y2="430"/><line x1="430" y1="575" x2="841" y2="460"/><line x1="430" y1="575" x2="973" y2="474"/>
+    <line x1="430" y1="575" x2="1052" y2="530"/><line x1="430" y1="575" x2="962" y2="612"/><line x1="430" y1="575" x2="856" y2="644"/>
+    <line x1="430" y1="575" x2="752" y2="622"/><line x1="430" y1="575" x2="644" y2="585"/><line x1="430" y1="575" x2="520" y2="636"/>
+  </g>
+  <circle cx="430" cy="575" r="62" fill="#fff"/>
+  <image href="logo_source.png" x="382" y="527" width="96" height="96" preserveAspectRatio="xMidYMid meet"/>
+</svg>
