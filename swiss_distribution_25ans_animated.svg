@@ -1,31 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
   <defs>
     <style>
-      .title{font:700 56px 'DejaVu Sans',Arial,sans-serif;fill:#222d3d}
-      .sub{font:400 30px 'DejaVu Sans',Arial,sans-serif;fill:#475973}
-      .wave{fill:#2c82ff}
+      .title{font:700 54px Arial,sans-serif;fill:#1f2d3d}
+      .sub{font:400 28px Arial,sans-serif;fill:#40566f}
+      .route{stroke:#6fd36f;stroke-width:4;fill:none;stroke-linecap:round;opacity:.75}
+      .pulse{fill:#43b943}
     </style>
-    <circle id="dot" r="9" fill="#49b85f" stroke="#fff" stroke-width="4"/>
+    <filter id="ds" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#9fb3c8" flood-opacity="0.45"/></filter>
   </defs>
-  <rect width="100%" height="100%" fill="#f5f8fc"/>
-  <text x="75" y="120" class="title">25 ans de distribution dans toute la Suisse</text>
-  <text x="78" y="175" class="sub">Réseau national de relais et dispatch</text>
-  <path d="M140 520 L180 470 L250 430 L320 410 L395 380 L460 360 L550 355 L620 335 L705 350 L780 330 L860 345 L930 380 L995 392 L1060 425 L1110 470 L1160 530 L1120 575 L1055 610 L990 650 L910 665 L840 700 L760 705 L700 680 L630 690 L565 670 L505 675 L440 650 L380 655 L330 630 L275 625 L230 600 L180 560 Z" fill="#e7edf5" stroke="#b4c0d2" stroke-width="5"/>
-  <g stroke="#58a4ff" stroke-width="3" opacity="0.95">
-    <line x1="395" y1="560" x2="250" y2="500"/><line x1="395" y1="560" x2="620" y2="430"/><line x1="395" y1="560" x2="880" y2="470"/><line x1="395" y1="560" x2="1000" y2="520"/><line x1="395" y1="560" x2="820" y2="620"/><line x1="395" y1="560" x2="1060" y2="560"/>
-  </g>
-  <g><use href="#dot" x="250" y="500"/><use href="#dot" x="620" y="430"/><use href="#dot" x="880" y="470"/><use href="#dot" x="1000" y="520"/><use href="#dot" x="820" y="620"/><use href="#dot" x="1060" y="560"/></g>
-  <circle cx="395" cy="560" r="42" fill="#fff"/>
-  <g transform="translate(350,515)"><circle cx="45" cy="45" r="43" fill="#8dc63f"/><path d="M8 22 C20 6, 38 -2, 61 1 C75 3,84 9,88 22 C70 20,53 20,36 22 C27 23,18 24,8 22Z" fill="#8a8a8f"/><path d="M14 24 C35 28,60 28,81 23" stroke="#fff" stroke-width="4" fill="none"/><path d="M45 29 C34 35,31 54,31 68" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M25 58 C39 60,52 60,64 58" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></g>
-  <circle cx="395" cy="560" r="56" fill="none" stroke="#49b85f" stroke-width="4" opacity="0.6">
-    <animate attributeName="r" values="48;62;48" dur="2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.7;0.15;0.7" dur="2s" repeatCount="indefinite"/>
-  </circle>
+  <rect width="100%" height="100%" fill="#f4f7fb"/>
+  <text x="70" y="105" class="title">25 ans de distribution dans toute la Suisse</text>
+  <text x="72" y="155" class="sub">Réseau national de relais</text>
 
-  <circle class="wave" r="5"><animateMotion dur="2.6s" repeatCount="indefinite" path="M395 560 L250 500"/></circle>
-  <circle class="wave" r="5"><animateMotion dur="2.2s" repeatCount="indefinite" path="M395 560 L620 430"/></circle>
-  <circle class="wave" r="5"><animateMotion dur="2.8s" repeatCount="indefinite" path="M395 560 L880 470"/></circle>
-  <circle class="wave" r="5"><animateMotion dur="3s" repeatCount="indefinite" path="M395 560 L1000 520"/></circle>
-  <circle class="wave" r="5"><animateMotion dur="2.4s" repeatCount="indefinite" path="M395 560 L820 620"/></circle>
-  <circle class="wave" r="5"><animateMotion dur="3.2s" repeatCount="indefinite" path="M395 560 L1060 560"/></circle>
+  <!-- Realistic Switzerland silhouette (hand-traced, improved proportions) -->
+  <path filter="url(#ds)" d="M186 563 L221 516 L278 487 L322 450 L387 432 L445 402 L501 394 L555 365 L622 361 L685 335 L751 344 L808 327 L874 342 L921 369 L968 373 L1025 403 L1080 447 L1135 486 L1172 532 L1146 580 L1088 620 L1043 657 L980 683 L914 688 L857 721 L790 724 L735 702 L671 710 L611 694 L551 698 L499 678 L435 681 L387 661 L332 657 L287 636 L238 627 L198 602 Z" fill="#ebf1f8" stroke="#aebdd0" stroke-width="5"/>
+
+  <!-- Hub near Lausanne/Bussigny area -->
+  <g id="hub" transform="translate(430 575)">
+    <circle cx="0" cy="0" r="62" fill="#ffffff"/>
+    <image href="logo_source.png" x="-48" y="-48" width="96" height="96" preserveAspectRatio="xMidYMid meet"/>
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#6fd36f" stroke-width="4" opacity=".55">
+      <animate attributeName="r" values="63;76;63" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".8;.2;.8" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Relay points (green only) -->
+  <g fill="#43b943" stroke="#fff" stroke-width="4">
+    <circle cx="292" cy="515" r="10"/><circle cx="362" cy="466" r="10"/><circle cx="570" cy="470" r="10"/>
+    <circle cx="698" cy="430" r="10"/><circle cx="841" cy="460" r="10"/><circle cx="973" cy="474" r="10"/>
+    <circle cx="1052" cy="530" r="10"/><circle cx="962" cy="612" r="10"/><circle cx="856" cy="644" r="10"/>
+    <circle cx="752" cy="622" r="10"/><circle cx="644" cy="585" r="10"/><circle cx="520" cy="636" r="10"/>
+  </g>
+
+  <!-- Dispatch routes -->
+  <g class="route">
+    <line x1="430" y1="575" x2="292" y2="515"/><line x1="430" y1="575" x2="362" y2="466"/><line x1="430" y1="575" x2="570" y2="470"/>
+    <line x1="430" y1="575" x2="698" y2="430"/><line x1="430" y1="575" x2="841" y2="460"/><line x1="430" y1="575" x2="973" y2="474"/>
+    <line x1="430" y1="575" x2="1052" y2="530"/><line x1="430" y1="575" x2="962" y2="612"/><line x1="430" y1="575" x2="856" y2="644"/>
+    <line x1="430" y1="575" x2="752" y2="622"/><line x1="430" y1="575" x2="644" y2="585"/><line x1="430" y1="575" x2="520" y2="636"/>
+  </g>
+
+  <!-- Green animated dispatch particles -->
+  <circle class="pulse" r="5"><animateMotion dur="2.2s" repeatCount="indefinite" path="M430 575 L292 515"/></circle>
+  <circle class="pulse" r="5"><animateMotion dur="2.0s" repeatCount="indefinite" path="M430 575 L570 470"/></circle>
+  <circle class="pulse" r="5"><animateMotion dur="2.8s" repeatCount="indefinite" path="M430 575 L698 430"/></circle>
+  <circle class="pulse" r="5"><animateMotion dur="3.0s" repeatCount="indefinite" path="M430 575 L841 460"/></circle>
+  <circle class="pulse" r="5"><animateMotion dur="3.1s" repeatCount="indefinite" path="M430 575 L973 474"/></circle>
+  <circle class="pulse" r="5"><animateMotion dur="3.4s" repeatCount="indefinite" path="M430 575 L1052 530"/></circle>
 </svg>
